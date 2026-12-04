@@ -10,12 +10,21 @@ A self-contained Fastify server. Runs alongside the Vite dev server and provides
 
 ## Modules
 
-| Module     | Base path                 | Auth required |
-| ---------- | ------------------------- | ------------- |
-| Auth       | `/api/auth`, `/api/users` | writes only   |
-| Products   | `/api/products`           | writes only   |
-| Marketing  | `/api/marketing/products` | writes only   |
-| Test utils | `/api/test`               | none          |
+| Module     | Base path                                               | Auth required |
+| ---------- | ------------------------------------------------------- | ------------- |
+| Auth       | `/api/auth`, `/api/users`                               | writes only   |
+| Products   | `/api/products`                                         | writes only   |
+| Marketing  | `/api/marketing/products`                               | writes only   |
+| Test utils | `/api/test`, `/api/hello-world-1`, `/api/hello-world-2` | none          |
+
+## Hello World endpoints
+
+The public test utility module provides these endpoints:
+
+| Method | Path                 | Authentication | Status | Response                    |
+| ------ | -------------------- | -------------- | ------ | --------------------------- |
+| `GET`  | `/api/hello-world-1` | none           | `200`  | `{"message":"Hello World"}` |
+| `GET`  | `/api/hello-world-2` | none           | `200`  | `{"message":"Hello World"}` |
 
 ## Commands
 
