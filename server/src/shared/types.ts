@@ -6,12 +6,18 @@ import type {
 } from "@/modules/marketing/marketing.types.js";
 import type { Cart } from "@/modules/carts/carts.types.js";
 
+export interface Wishlist {
+  userId: number;
+  productIds: string[];
+}
+
 export interface DatabaseSchema {
   users: User[];
   products: Product[];
   marketingProducts: MarketingProduct[];
   carts: Cart[];
   reviews: Review[];
+  wishlists: Wishlist[];
 }
 
 export const CATEGORIES = ["clothing", "jewelery", "electronics"] as const;

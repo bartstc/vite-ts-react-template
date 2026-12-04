@@ -11,7 +11,7 @@ import { seedReviews } from "@/db/seed-data/reviews.js";
 // stops restoring a clean state.
 function freshSeed(): Pick<
   DatabaseSchema,
-  "users" | "products" | "marketingProducts" | "carts" | "reviews"
+  "users" | "products" | "marketingProducts" | "carts" | "reviews" | "wishlists"
 > {
   return structuredClone({
     users: seedUsers,
@@ -19,6 +19,7 @@ function freshSeed(): Pick<
     marketingProducts: seedMarketing,
     carts: seedCarts,
     reviews: seedReviews,
+    wishlists: [],
   });
 }
 

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentPath": "specs/004-product-wishlist/requirements.md",
+  "createdAt": "2026-12-03T23:59:48.581Z",
+  "updatedAt": "2026-12-04T00:00:03.305Z",
+  "entries": [
+    {
+      "id": "ca48da3e-e307-4008-8404-5cdc5b5a1315",
+      "kind": "comment",
+      "operation": "comment",
+      "createdAt": "2026-12-03T23:59:48.581Z",
+      "section": {
+        "heading": "1. Goal & Context"
+      },
+      "selection": {
+        "text": "cation, routing, and the local API. Authenticated users can save and remove products, revisit their saved products on a dedicated page, and continue shopping from that page. Wishlist data remains"
+      },
+      "comment": "ok",
+      "events": [
+        {
+          "eventId": "afaa3716-0eba-47f6-b360-3d7f827c26b8",
+          "type": "created",
+          "timestamp": "2026-12-03T23:59:48.581Z"
+        },
+        {
+          "eventId": "6cb456e1-1343-4975-8753-7cd877f33404",
+          "type": "submitted",
+          "timestamp": "2026-12-04T00:00:03.305Z"
+        },
+        {
+          "eventId": "dbf2e88a-9c16-4f7e-a27c-c04a1ed3b052",
+          "type": "addressed",
+          "timestamp": "2026-12-04T00:00:03.305Z",
+          "response": "Accepted; the goal and context text describes the intended wishlist scope and is left unchanged."
+        }
+      ]
+    }
+  ]
+}
