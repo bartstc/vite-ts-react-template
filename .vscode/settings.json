@@ -32,7 +32,6 @@
     ".github/instructions": true
   },
   "chat.tools.terminal.autoApprove": {
-    // Safe read-only commands
     "cd": true,
     "echo": true,
     "ls": true,
@@ -55,8 +54,6 @@
     "du": true,
     "df": true,
     "sleep": true,
-
-    // Git commands
     "/^git\\s+(status|diff|log|show|branch)\\b/": true,
     "/^git\\s+status(\\s+.*)?$/": true,
     "/^git status\\b/": true,
@@ -66,17 +63,13 @@
     "/^git add\\b/": true,
     "/^git commit\\b/": true,
     "/^git pull\\b/": true,
-    "/^git push\\b(?!.*--force)/": true, // Allow push but not force push
+    "/^git push\\b(?!.*--force)/": true,
     "/^git checkout\\b/": true,
-
-    // File operations
     "find": true,
     "/^find\\b.*-(delete|exec|execdir|fprint|fprintf|fls|ok|okdir)\\b/": false,
     "mkdir": true,
     "rg": true,
     "/^rg\\b/": true,
-
-    // Pnpm commands
     "pnpm dev": true,
     "pnpm lint": true,
     "/^pnpm lint:/": true,
@@ -86,12 +79,8 @@
     "pnpm test:unit": true,
     "pnpm test:storybook": true,
     "/^pnpm exec prettier/": true,
-
-    // GitHub CLI
     "/^gh pr view/": true,
     "/^gh pr diff/": true,
-
-    // PowerShell commands
     "Get-ChildItem": true,
     "Get-Content": true,
     "Get-Date": true,
@@ -108,8 +97,6 @@
     "/^Compare-[a-z0-9]/i": true,
     "/^Format-[a-z0-9]/i": true,
     "/^Sort-[a-z0-9]/i": true,
-
-    // Safety patterns
     "column": true,
     "/^column\\b.*-c\\s+[0-9]{4,}/": false,
     "date": true,
@@ -120,8 +107,6 @@
     "/^sort\\b.*-(o|S)\\b/": false,
     "tree": true,
     "/^tree\\b.*-o\\b/": false,
-
-    // Command substitution blocks
     "/\\(.+\\)/": {
       "approve": false,
       "matchCommandLine": true
@@ -134,8 +119,6 @@
       "approve": false,
       "matchCommandLine": true
     },
-
-    // DANGEROUS COMMANDS - Explicitly blocked
     "rm": false,
     "rmdir": false,
     "del": false,
@@ -151,30 +134,22 @@
     "spps": false,
     "taskkill": false,
     "taskkill.exe": false,
-
-    // Network commands blocked
     "curl": false,
     "wget": false,
     "Invoke-RestMethod": false,
     "Invoke-WebRequest": false,
     "irm": false,
     "iwr": false,
-
-    // Permission changes blocked
     "chmod": false,
     "chown": false,
     "Set-ItemProperty": false,
     "sp": false,
     "Set-Acl": false,
-
-    // Code execution blocked
     "jq": false,
     "xargs": false,
     "eval": false,
     "Invoke-Expression": false,
     "iex": false,
-
-    // Additional dangerous patterns deny list
     "/^rm -rf \\//": false,
     "/^sudo rm/": false,
     "/^git clean/": false,
@@ -185,6 +160,10 @@
     "shutdown": false,
     "reboot": false,
     "/^mkfs\\./": false,
-    "/^killall/": false
+    "/^killall/": false,
+    "/^corepack pnpm exec vitest run --project unit src/lib/api\\\\wishlist\\\\wishlist-api\\.test\\.ts --reporter=verbose$/": {
+      "approve": true,
+      "matchCommandLine": true
+    }
   }
 }
